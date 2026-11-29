@@ -1,0 +1,25 @@
+# ── GSD / agent framework files (not part of the project) ──
+.agent/
+.agents/
+.gemini/
+.gsd/
+adapters/
+scripts/
+
+# ── GSD meta files ──
+GSD-STYLE.md
+PROJECT_RULES.md
+VERSION
+model_capabilities.yaml
+
+# ── OS & editor noise ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ── Logs ──
+*.log

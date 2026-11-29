@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forgot Password - Vault</title>
+  <meta name="description" content="Reset your Vault password. Enter your email and we will send you a reset link." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <div class="app-layout">
+
+    <!-- ── Left: brand panel ─────────────────────────────────────── -->
+    <aside class="brand-panel" aria-label="Brand information">
+      <a href="index.html" class="brand-logo" aria-label="Vault home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#1a1a1e"/>
+          <rect x="8" y="8" width="16" height="16" rx="3" stroke="#D4A853" stroke-width="1.5" fill="none"/>
+          <rect x="13" y="13" width="6" height="6" rx="1" fill="#D4A853"/>
+        </svg>
+        <span class="brand-logo-text">Vault</span>
+      </a>
+
+      <div class="brand-content">
+        <h1 class="brand-tagline">
+          Regain access<br>
+          in <em>moments</em>.
+        </h1>
+        <p class="brand-description">
+          Forgot your password? No problem. Enter the email address tied to
+          your account and we will send you a secure link to reset it.
+        </p>
+      </div>
+
+      <p class="brand-footer">
+        &copy; <span class="year"></span> Vault, Inc. All rights reserved.
+      </p>
+    </aside>
+
+    <!-- ── Right: form panel ─────────────────────────────────────── -->
+    <main class="form-panel" id="main-content">
+      <div class="auth-card" role="main">
+
+        <!-- Mobile logo -->
+        <div class="mobile-brand" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#1a1a1e"/>
+            <rect x="8" y="8" width="16" height="16" rx="3" stroke="#D4A853" stroke-width="1.5" fill="none"/>
+            <rect x="13" y="13" width="6" height="6" rx="1" fill="#D4A853"/>
+          </svg>
+          <span class="mobile-brand-name">Vault</span>
+        </div>
+
+        <!-- ── Default: forgot form ──────────────────────────────── -->
+        <section id="forgot-form-section" aria-label="Reset password">
+          <p class="card-eyebrow">Password reset</p>
+          <h2 class="card-heading">Forgot Password?</h2>
+          <p class="card-subtext">
+            Enter the email address on your account and we will send
+            a reset link within a few minutes.
+          </p>
+
+          <form id="forgot-form" novalidate>
+
+            <!-- Email -->
+            <div class="form-group" id="fp-group-email">
+              <div class="input-wrap">
+                <input
+                  type="email"
+                  id="fp-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder=" "
+                  required
+                  aria-required="true"
+                  aria-describedby="fp-email-error"
+                />
+                <label for="fp-email">Email address</label>
+              </div>
+              <span class="field-error" id="fp-email-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn-primary" id="forgot-btn">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-label">Send Reset Link</span>
+            </button>
+
+          </form>
+
+          <p class="card-footer" style="margin-top: 24px;">
+            Remembered it?
+            <a href="index.html" class="link">Back to Sign In</a>
+          </p>
+        </section>
+
+        <!-- ── Success state ─────────────────────────────────────── -->
+        <section class="success-state" id="forgot-success" aria-label="Reset link sent" aria-live="polite">
+          <div class="success-icon" aria-hidden="true">
+            <!-- Envelope icon -->
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+              <rect x="2" y="6" width="22" height="15" rx="2.5" stroke="#5cb87e" stroke-width="1.5"/>
+              <path d="M2 9l11 7 11-7" stroke="#5cb87e" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h2 class="success-heading">Check your inbox</h2>
+          <p class="success-body" id="forgot-success-body">
+            We sent a reset link to your email address. It expires in 15 minutes.
+          </p>
+          <a href="index.html" class="btn-secondary" style="text-decoration:none;">Back to Sign In</a>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
