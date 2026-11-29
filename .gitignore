@@ -12,6 +12,9 @@ PROJECT_RULES.md
 VERSION
 model_capabilities.yaml
 
+# ── Node ──
+node_modules/
+
 # ── OS & editor noise ──
 .DS_Store
 Thumbs.db
