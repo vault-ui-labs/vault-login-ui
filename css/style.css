@@ -86,9 +86,36 @@ body {
   color: var(--clr-text-primary);
   background-color: var(--clr-bg);
   min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Demo notice bar ─────────────────────────────────────────────────────── */
+.demo-banner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  background: var(--clr-surface-2);
+  border-bottom: 1px solid var(--clr-border);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--clr-text-primary);
+  text-align: center;
+}
+
+.demo-banner-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--clr-accent);
+  flex-shrink: 0;
 }
 
 /* ── Grain overlay ───────────────────────────────────────────────────────── */
@@ -124,7 +151,8 @@ body::before {
   z-index: 1;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  min-height: 100dvh;
+  flex: 1;
+  min-height: 0;
 }
 
 /* Left brand panel */
@@ -756,9 +784,12 @@ body::before {
   }
 
   .form-panel {
+    flex-direction: column;
     padding: var(--sp-6) var(--sp-4);
-    align-items: flex-start;
-    padding-top: var(--sp-10);
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: var(--sp-8);
+    gap: var(--sp-6);
   }
 
   .auth-card {
@@ -822,4 +853,15 @@ body::before {
   .mobile-brand {
     display: flex;
   }
+
+  .mobile-footer {
+    display: block;
+  }
+}
+
+.mobile-footer {
+  display: none;
+  font-size: 0.8125rem;
+  color: var(--clr-text-hint);
+  text-align: center;
 }

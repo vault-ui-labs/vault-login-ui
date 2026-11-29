@@ -3,12 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Create Account - Vault</title>
-  <meta name="description" content="Create your Vault account and get access to a private, focused workspace built for clear thinking." />
+  <title>Vault UI Demo | Create Account</title>
+  <meta name="description" content="Vault UI Demo - a front-end registration interface design demo for a college project. No real accounts or server requests." />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
+  <!-- Always-on demo notice bar -->
+  <div class="demo-banner" role="note">
+    <span class="demo-banner-dot" aria-hidden="true"></span>
+    <span>Demo interface for a college project. No real accounts. Nothing you type is sent or stored.</span>
+  </div>
 
   <div class="page-glow" aria-hidden="true"></div>
 
@@ -32,13 +39,13 @@
           with a <em>single step</em>.
         </h1>
         <p class="brand-description">
-          Your account is your starting point. Set it up in under a minute
-          and get immediate access to everything Vault has to offer.
+          A front-end registration UI demo showcasing floating labels,
+          live validation, and a client-side password strength meter.
         </p>
       </div>
 
       <p class="brand-footer">
-        &copy; <span class="year"></span> Vault, Inc. All rights reserved.
+        Demo project for college. Not a real service.
       </p>
     </aside>
 
@@ -57,10 +64,10 @@
         </div>
 
         <!-- ── Default: signup form ──────────────────────────────── -->
-        <section id="signup-form-section" aria-label="Create account">
-          <p class="card-eyebrow">Get started</p>
+        <section id="signup-form-section" aria-label="Demo create account">
+          <p class="card-eyebrow">UI Demo</p>
           <h2 class="card-heading">Create Account</h2>
-          <p class="card-subtext">Join thousands of teams already using Vault.</p>
+          <p class="card-subtext">Preview the registration validation and password strength meter.</p>
 
           <!-- Error banner -->
           <div class="error-banner" id="signup-error" role="alert" aria-live="assertive" aria-atomic="true">
@@ -229,12 +236,13 @@
               <path d="M8 13.5l3.5 3.5 6.5-7" stroke="#5cb87e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
-          <h2 class="success-heading">Account created!</h2>
-          <p class="success-body" id="signup-success-body">Your account is ready. You can now sign in.</p>
+          <h2 class="success-heading">Demo registration complete</h2>
+          <p class="success-body" id="signup-success-body">Demo registration complete. No account was created or stored.</p>
           <a href="index.html" class="btn-primary" style="text-decoration:none; max-width:200px;">Go to Sign In</a>
         </section>
 
       </div>
+      <p class="mobile-footer">Demo project for college. Not a real service.</p>
     </main>
 
   </div>

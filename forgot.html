@@ -3,12 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Forgot Password - Vault</title>
-  <meta name="description" content="Reset your Vault password. Enter your email and we will send you a reset link." />
+  <title>Vault UI Demo | Reset Password</title>
+  <meta name="description" content="Vault UI Demo - a front-end password reset interface design demo for a college project. No real accounts or server requests." />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
+  <!-- Always-on demo notice bar -->
+  <div class="demo-banner" role="note">
+    <span class="demo-banner-dot" aria-hidden="true"></span>
+    <span>Demo interface for a college project. No real accounts. Nothing you type is sent or stored.</span>
+  </div>
 
   <div class="page-glow" aria-hidden="true"></div>
 
@@ -31,13 +38,13 @@
           in <em>moments</em>.
         </h1>
         <p class="brand-description">
-          Forgot your password? No problem. Enter the email address tied to
-          your account and we will send you a secure link to reset it.
+          A front-end password reset UI demo showing email format validation
+          and client-side confirmation feedback.
         </p>
       </div>
 
       <p class="brand-footer">
-        &copy; <span class="year"></span> Vault, Inc. All rights reserved.
+        Demo project for college. Not a real service.
       </p>
     </aside>
 
@@ -56,12 +63,11 @@
         </div>
 
         <!-- ── Default: forgot form ──────────────────────────────── -->
-        <section id="forgot-form-section" aria-label="Reset password">
-          <p class="card-eyebrow">Password reset</p>
+        <section id="forgot-form-section" aria-label="Demo reset password">
+          <p class="card-eyebrow">UI Demo</p>
           <h2 class="card-heading">Forgot Password?</h2>
           <p class="card-subtext">
-            Enter the email address on your account and we will send
-            a reset link within a few minutes.
+            Enter any valid email format to preview the reset confirmation state.
           </p>
 
           <form id="forgot-form" novalidate>
@@ -106,14 +112,15 @@
               <path d="M2 9l11 7 11-7" stroke="#5cb87e" stroke-width="1.5" stroke-linejoin="round"/>
             </svg>
           </div>
-          <h2 class="success-heading">Check your inbox</h2>
+          <h2 class="success-heading">Demo reset preview</h2>
           <p class="success-body" id="forgot-success-body">
-            We sent a reset link to your email address. It expires in 15 minutes.
+            Demo preview complete. No email was sent.
           </p>
           <a href="index.html" class="btn-secondary" style="text-decoration:none;">Back to Sign In</a>
         </section>
 
       </div>
+      <p class="mobile-footer">Demo project for college. Not a real service.</p>
     </main>
 
   </div>

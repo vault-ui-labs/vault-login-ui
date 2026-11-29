@@ -3,12 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sign In - Vault</title>
-  <meta name="description" content="Sign in to Vault - your secure, private workspace for focused work and thoughtful decisions." />
+  <title>Vault UI Demo | Login</title>
+  <meta name="description" content="Vault UI Demo - a front-end login interface design demo for a college project. No real accounts or server requests." />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+
+  <!-- Always-on demo notice bar -->
+  <div class="demo-banner" role="note">
+    <span class="demo-banner-dot" aria-hidden="true"></span>
+    <span>Demo interface for a college project. No real accounts. Nothing you type is sent or stored.</span>
+  </div>
 
   <!-- Ambient radial glow -->
   <div class="page-glow" aria-hidden="true"></div>
@@ -40,7 +47,7 @@
       </div>
 
       <p class="brand-footer">
-        &copy; <span class="year"></span> Vault, Inc. All rights reserved.
+        Demo project for college. Not a real service.
       </p>
     </aside>
 
@@ -59,10 +66,10 @@
         </div>
 
         <!-- ── Default: login form ───────────────────────────────── -->
-        <section id="login-form-section" aria-label="Sign in">
-          <p class="card-eyebrow">Welcome back</p>
+        <section id="login-form-section" aria-label="Demo login">
+          <p class="card-eyebrow">UI Demo</p>
           <h2 class="card-heading">Welcome Back!</h2>
-          <p class="card-subtext">Sign in to continue to your workspace.</p>
+          <p class="card-subtext">Try the interactive login flow with the demo credentials below.</p>
 
           <!-- Error banner (aria-live for screen readers) -->
           <div class="error-banner" id="login-error" role="alert" aria-live="assertive" aria-atomic="true">
@@ -175,11 +182,12 @@
             </svg>
           </div>
           <h2 class="success-heading" id="welcome-heading">Welcome back!</h2>
-          <p class="success-body" id="welcome-body">You are signed in.</p>
+          <p class="success-body" id="welcome-body">Demo login succeeded. No session or data was sent to a server.</p>
           <button type="button" class="btn-secondary" id="sign-out-btn">Sign Out</button>
         </section>
 
       </div>
+      <p class="mobile-footer">Demo project for college. Not a real service.</p>
     </main>
 
   </div>

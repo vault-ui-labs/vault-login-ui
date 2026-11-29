@@ -1,6 +1,12 @@
-# Vault
+# Vault UI Demo
 
-A premium, dark-editorial authentication UI built with plain HTML, CSS, and vanilla JavaScript. No frameworks, no build step, no npm. Open `index.html` in a browser and it works.
+A front-end authentication UI demo for a college project, built with plain HTML, CSS, and vanilla JavaScript. No frameworks, no build step, no npm. Open `index.html` in a browser and it works.
+
+---
+
+## Demo disclaimer
+
+This is a static front-end UI demo created for a college project. It is not a real service and has no backend. No accounts are created, no emails are sent, and nothing you type is transmitted over the network. The only browser storage used is `localStorage` for the optional "Remember me" username (the password is never stored).
 
 ---
 

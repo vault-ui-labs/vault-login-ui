@@ -292,7 +292,7 @@ function hideBanner(banner) {
     if (successState) {
       /* Use textContent — safe */
       safeText(welcomeHeading, 'Welcome back, ' + username + '!');
-      safeText(welcomeBody, 'You are now signed in to your Vault workspace.');
+      safeText(welcomeBody, 'Demo login succeeded. No session or data was sent to a server.');
       setVisible(successState, true);
       successState.setAttribute('tabindex', '-1');
       successState.focus();
@@ -511,7 +511,7 @@ function hideBanner(banner) {
       var email = emailInput ? emailInput.value.trim() : '';
       if (formSection) formSection.style.display = 'none';
       if (successSection) {
-        safeText(successBody, 'Your account has been created. A confirmation was sent to ' + email + '.');
+        safeText(successBody, 'Demo registration complete for ' + email + '. No account was created or stored.');
         setVisible(successSection, true);
         successSection.setAttribute('tabindex', '-1');
         successSection.focus();
@@ -572,7 +572,7 @@ function hideBanner(banner) {
       setButtonLoading(forgotBtn, false);
       if (formSection) formSection.style.display = 'none';
       if (successSection) {
-        safeText(successBody, 'We sent a reset link to ' + email + '. It expires in 15 minutes.');
+        safeText(successBody, 'Demo preview complete for ' + email + '. No email was sent.');
         setVisible(successSection, true);
         successSection.setAttribute('tabindex', '-1');
         successSection.focus();
