@@ -1,4 +1,4 @@
-# Vault UI Demo
+# VAULT UI DEMO
 
 A front-end authentication UI demo for a college project, built with plain HTML, CSS, and vanilla JavaScript. No frameworks, no build step, no npm. Open `index.html` in a browser and it works.
 
@@ -123,5 +123,6 @@ All colors, spacing, radii, and transitions are set as CSS custom properties on 
 ```
 
 ---
+NAME - VAISHNAVI ISRANNAVAR
 
 &copy; 2024 Vault, Inc. All rights reserved.
